@@ -4,10 +4,13 @@
   "description": "Mod pack that consolidates all Frozen Goodies mods for Massive Planets and More into one mod.",
   "author": "QuingKhaos",
   "homepage": "https://discord.gg/SYmkaDjFCt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "factorio_version": "2.0",
   "dependencies": [
     "base >= 2.0.77",
+
+    "! khaosmassive-frozen-food",
+    "! khaosmassive-spoilage-solution",
 
     "frozen-goodies >= 0.0.1",
     "frozen-goodies-aquilo-seabloom-algaculture >= 1.0.0",
